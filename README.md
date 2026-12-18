@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/react/multiselect/)** | **[npm](https://www.npmjs.com/package/@stackline/react-multiselect-dropdown)** | **[Issues](https://github.com/alexandroit/react-multiselect-dropdown/issues)** | **[Repository](https://github.com/alexandroit/react-multiselect-dropdown)**
 
-**Current package version:** `19.1.11`
+**Current package version:** `19.1.12`
 
 ---
+
+## What's new in 19.1.12
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `vite` 8.4.4 (CVE-2026-140097).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 4).
 
 ## Why this package?
 
@@ -26,7 +34,7 @@ This README documents React 19 package `19.1.11`. It keeps the guided structural
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/react-multiselect-dropdown@19.1.11` |
+| Package | `@stackline/react-multiselect-dropdown@19.1.12` |
 | Peer: `react` | `>=19.0.0 <20.0.0` |
 | Peer: `react-dom` | `>=19.0.0 <20.0.0` |
 | Runtime dependencies | None; framework peers are supplied by the application |
@@ -50,7 +58,7 @@ Each package family installs on its matching React family. Keep the package fami
 ## Installation
 
 ```bash
-npm install @stackline/react-multiselect-dropdown@19.1.11 --save-exact
+npm install @stackline/react-multiselect-dropdown@19.1.12 --save-exact
 ```
 
 Install `19.1.11` for React 19.x applications. The styled component includes its component styles and injects them at runtime. The headless hook does not inject CSS and lets your application own the markup and styling. This maintenance release is API-compatible with the 19.1 line and is tested against React 19.3.1.
@@ -562,7 +570,7 @@ Use the dedicated React 19 StackBlitz project when you want a fast editable exam
 
 ### Official React 19 Test Matrix
 
-The React 19 release was tested in a clean React `19.3.1` application with `@stackline/react-multiselect-dropdown@19.1.11`. The docs use the same examples from that test app, including keyboard navigation, focus, ARIA behavior, badge counters, responsive action buttons, scrollable lists, dialog-safe body overlays, the corrected left-aligned placeholder with vertical centering, guided Slots API customization, headless/custom HTML, and the combobox contract checks for Backspace, Escape, focused badge removal, focus, and option ARIA.
+The React 19 release was tested in a clean React `19.3.1` application with `@stackline/react-multiselect-dropdown@19.1.12`. The docs use the same examples from that test app, including keyboard navigation, focus, ARIA behavior, badge counters, responsive action buttons, scrollable lists, dialog-safe body overlays, the corrected left-aligned placeholder with vertical centering, guided Slots API customization, headless/custom HTML, and the combobox contract checks for Backspace, Escape, focused badge removal, focus, and option ARIA.
 
 The same core scenarios are validated for the visual skins:
 
